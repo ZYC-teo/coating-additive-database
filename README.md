@@ -1,14 +1,14 @@
 <div align="center">
 
-# 涂料助剂库
+# 涂料研发助手
 
 **查得到 · 比得清 · 选得对**
 
 涂料助剂参数查询 · 微信小程序 · 免费 · 无需登录
 
-**微信搜一搜「涂料助剂库」直接使用**
+**微信搜一搜「涂料研发助手」直接使用**
 
-<img src="images/qrcode.jpg" width="200" alt="涂料助剂库 小程序码">
+<img src="images/qrcode.jpg" width="200" alt="涂料研发助手 小程序码">
 
 </div>
 
@@ -124,7 +124,7 @@
 免费，不需要登录。
 
 **要装 App 吗？**
-不用。微信小程序，搜「涂料助剂库」或扫码即用。
+不用。微信小程序，搜「涂料研发助手」或扫码即用。
 
 **数据准吗？**
 整理自厂商公开 TDS，可能存在滞后或录入误差。选型请以厂商最新 TDS 和实测为准。
@@ -151,7 +151,7 @@
 <details>
 <summary>English</summary>
 
-**Coating Additive Database (涂料助剂库)** is a free WeChat mini program for coating additive lookup, built for formulators and purchasing staff in the coatings, inks and adhesives industry.
+**Coating R&D Assistant (涂料研发助手)** is a free WeChat mini program for coating additive lookup, built for formulators and purchasing staff in the coatings, inks and adhesives industry.
 
 It covers 3,789 additive grades from 9 major suppliers — Dow, BYK, Elementis, Evonik, BASF, Munzing, Borchers, Zschimmer & Schwarz and Michelman.
 
@@ -163,6 +163,6 @@ It covers 3,789 additive grades from 9 major suppliers — Dow, BYK, Elementis, 
 
 All parameters are extracted from publicly available technical data sheets (TDS). Missing values are left blank and marked "to be supplemented" — nothing is inferred. No AI-generated content, no formulation generation, no ranking.
 
-Search "涂料助剂库" in WeChat, or scan the mini program code in this repository.
+Search "涂料研发助手" in WeChat, or scan the mini program code in this repository.
 
 </details>
